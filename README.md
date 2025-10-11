@@ -1,16 +1,160 @@
-## Hi there 👋
+<div align="center">
+  
+![Header](https://raw.githubusercontent.com/jeremiah-eth/jeremiah-eth/main/images/header.png)
 
-<!--
-**jeremiah-eth/jeremiah-eth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm Jeremiah-eth
 
-Here are some ideas to get you started:
+### Blockchain Developer | Smart Contract Engineer | Web3 Builder
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Profile Banner](https://raw.githubusercontent.com/jeremiah-eth/jeremiah-eth/main/images/banner.png)
+
+</div>
+
+## 🚀 About Me
+
+I'm a blockchain developer specializing in smart contract development, Web3 tooling, ZK tech and cross-chain infrastructure. I build production-ready omnichain solutions that bridge EVM and non-EVM ecosystems, with expertise in smart contract auditing, Rust, full-stack development, and modern database technologies.
+
+<img align="right" src="https://raw.githubusercontent.com/jeremiah-eth/jeremiah-eth/main/images/character.png" width="200" alt="Character"/>
+
+- 🔭 I'm currently working on **omnichain solutions bridging EVM and non-EVM ecosystems**
+- 🌱 I'm currently learning **Advanced ZK technology and cross-chain protocol design**
+- 👯 I'm looking to collaborate on **Web3 infrastructure, DeFi protocols, and omnichain developer tooling**
+- 💬 Ask me about **Solidity, Rust, Smart Contract Auditing, Omnichain Development, and ZK Technology**
+- 📫 How to reach me: **ihejierechibueze@gmail.com**
+- ⚡ Fun fact: **I turn smart contract ABIs into TypeScript magic!**
+
+<br clear="right"/>
+
+## 🛠️ Tech Stack
+
+### Blockchain & Smart Contracts
+![Solidity](https://img.shields.io/badge/-Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Web3.js](https://img.shields.io/badge/-Web3.js-F16822?style=flat-square&logo=web3.js&logoColor=white)
+![Ethers.js](https://img.shields.io/badge/-Ethers.js-2535A0?style=flat-square&logo=ethereum&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![LayerZero](https://img.shields.io/badge/-LayerZero-000000?style=flat-square&logo=ethereum&logoColor=white)
+![Security](https://img.shields.io/badge/-Security-FF6B6B?style=flat-square&logo=security&logoColor=white)
+
+### Languages & Frameworks
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+### Databases & Backend
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+
+### Development Tools
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Bun](https://img.shields.io/badge/-Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![Hardhat](https://img.shields.io/badge/-Hardhat-FFF100?style=flat-square&logo=ethereum&logoColor=black)
+![Slither](https://img.shields.io/badge/-Slither-FF6B6B?style=flat-square&logo=security&logoColor=white)
+![Mythril](https://img.shields.io/badge/-Mythril-FF6B6B?style=flat-square&logo=security&logoColor=white)
+
+## 🏆 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔧 [SOLTEST-CLI](https://github.com/jeremiah-eth/SOLTEST-CLI)
+A powerful command-line tool for Solidity smart contract development, testing, and deployment built with Bun.
+
+**Tech Stack:** `TypeScript` `Solidity` `CLI` `Bun`
+
+⭐ 2 Stars
+
+</td>
+<td width="50%">
+
+### 📦 [abi-to-sdk](https://github.com/jeremiah-eth/abi-to-sdk)
+Transform any smart contract ABI into a fully-typed, production-ready TypeScript SDK with ethers.js integration.
+
+**Tech Stack:** `TypeScript` `ethers.js` `Code Generation`
+
+⭐ 1 Star
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🌐 [Omnichain Name Resolver](https://github.com/jeremiah-eth/omnichain-name-resolver)
+Smart contract system for resolving `.eth` (ENS) and `.lens` names across chains using LayerZero and CCIP-Read.
+
+**Tech Stack:** `Solidity` `LayerZero` `Omnichain` `ENS`
+
+⭐ 1 Star
+
+</td>
+<td width="50%">
+
+### 💰 [Stablecoin Infrastructure](https://github.com/jeremiah-eth/stablecoin-infra)
+Fiat-backed stablecoin implementation with ERC-20 functionality, reserve management, and permit support.
+
+**Tech Stack:** `Solidity` `DeFi` `Stablecoin`
+
+⭐ 2 Stars
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 💻 [Solidity IDE](https://github.com/jeremiah-eth/Solidity-IDE)
+Professional web-based Solidity IDE with Monaco editor, gas estimation, contract verification, and multi-chain support.
+
+**Tech Stack:** `TypeScript` `Monaco Editor` `Web3`
+
+</td>
+<td width="50%">
+
+### 🧩 [Cheeky LeetCodes](https://github.com/jeremiah-eth/cheeky-leetcodes)
+Comprehensive collection of LeetCode problem solutions implemented in C++ and Python.
+
+**Tech Stack:** `C++` `Python` `Algorithms`
+
+⭐ 1 Star
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub Stats
+
+<div align="center">
+  
+![Jeremiah's GitHub stats](https://github-readme-stats.vercel.app/api?username=jeremiah-eth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jeremiah-eth&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jeremiah-eth&theme=tokyonight&hide_border=true&background=0D1117)
+
+</div>
+
+## 🔗 Connect with Me
+
+<div align="center">
+
+[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/jeremiah_eth)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihejierechibueze@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+  
+💡 *"Building the infrastructure for the decentralized future"*
+
+![Profile Views](https://komarev.com/ghpvc/?username=jeremiah-eth&color=blueviolet&style=flat-square)
+
+</div>
