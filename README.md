@@ -12,16 +12,16 @@
 
 ## 🚀 About Me
 
-I'm a blockchain developer specializing in smart contract development, Web3 tooling, ZK tech and cross-chain infrastructure. I build production-ready omnichain solutions that bridge EVM and non-EVM ecosystems, with expertise in smart contract auditing, Rust, full-stack development, and modern database technologies.
+I'm a Senior Blockchain & Fullstack Engineer specializing in secure smart contract architecture, Web3 developer tooling, and cross-chain messaging. I design and build gas-efficient, production-hardened omnichain applications that bridge EVM and non-EVM ecosystems, with a heavy focus on security auditing and robust decentralized architectures.
 
 <img align="right" src="https://raw.githubusercontent.com/jeremiah-eth/jeremiah-eth/main/images/character.png" width="200" alt="Character"/>
 
-- 🔭 I'm currently working on **omnichain solutions bridging EVM and non-EVM ecosystems**
-- 🌱 I'm currently learning **Advanced ZK technology and cross-chain protocol design**
-- 👯 I'm looking to collaborate on **Web3 infrastructure, DeFi protocols, and omnichain developer tooling**
-- 💬 Ask me about **Solidity, Rust, Smart Contract Auditing, Omnichain Development, and ZK Technology**
-- 📫 How to reach me: **ihejierechibueze@gmail.com**
-- ⚡ Fun fact: **I turn smart contract ABIs into TypeScript magic!**
+- 🔭 **Current Focus:** Optimizing cross-chain tokenomics & state synchronization using LayerZero & CCIP.
+- 🌱 **Learning & Research:** Writing zero-knowledge circuits (Noir/Circom) and designing rollup-centric bridges.
+- 👯 **Collaboration:** Open to collaborating on Web3 developer tools, DeFi protocol architecture, and secure SDK generation.
+- 💬 **Ask me about:** Solidity/Yul patterns, Rust/Go backends, smart contract auditing, and EVM internals.
+- 📫 **Reach out:** ihejierechibueze@gmail.com
+- ⚡ **Fun fact:** I turn complex smart contract ABIs into fully-typed TypeScript magic!
 
 <br clear="right"/>
 
@@ -144,6 +144,7 @@ Comprehensive collection of LeetCode problem solutions implemented in C++ and Py
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/-Website-12100E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.ihejierejeremiah.com)
 [![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/jerrydotdev)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihejierechibueze@gmail.com)
 
