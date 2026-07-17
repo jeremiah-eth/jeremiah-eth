@@ -71,8 +71,28 @@ I'm a Senior Blockchain & Fullstack Engineer specializing in secure smart contra
 <tr>
 <td width="50%">
 
+### 💻 [Solidity IDE](https://github.com/jeremiah-eth/Solidity-IDE)
+A feature-rich browser-based development environment for Solidity. Integrates Monaco Editor, real-time solc-js compilation, gas profiling, automated contract verification, and multi-chain deployment.
+
+**Tech Stack:** `TypeScript` `Monaco Editor` `Web3.js` `EVM`
+
+</td>
+<td width="50%">
+
+### 🌐 [Omnichain Name Resolver](https://github.com/jeremiah-eth/omnichain-name-resolver)
+Cross-chain ENS/Lens identity resolution protocol. Leverages LayerZero cross-chain communication and EIP-3668 (CCIP-Read) to resolve decentralized naming records securely across multiple layers.
+
+**Tech Stack:** `Solidity` `LayerZero` `Omnichain` `EIP-3668`
+
+⭐ 1 Star
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 🔧 [SOLTEST-CLI](https://github.com/jeremiah-eth/SOLTEST-CLI)
-A powerful command-line tool for Solidity smart contract development, testing, and deployment built with Bun.
+High-performance developer CLI built with Bun. Simplifies compilation, test execution, gas estimation, and secure contract deployments directly from the terminal.
 
 **Tech Stack:** `TypeScript` `Solidity` `CLI` `Bun`
 
@@ -82,53 +102,23 @@ A powerful command-line tool for Solidity smart contract development, testing, a
 <td width="50%">
 
 ### 📦 [abi-to-sdk](https://github.com/jeremiah-eth/abi-to-sdk)
-Transform any smart contract ABI into a fully-typed, production-ready TypeScript SDK with ethers.js integration.
+Zero-config code generator that transpiles raw smart contract ABIs into typed, production-ready TypeScript SDK clients with built-in client wrappers.
 
-**Tech Stack:** `TypeScript` `ethers.js` `Code Generation`
+**Tech Stack:** `TypeScript` `Ethers.js` `Code Generation`
 
 ⭐ 1 Star
 
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-### 🌐 [Omnichain Name Resolver](https://github.com/jeremiah-eth/omnichain-name-resolver)
-Smart contract system for resolving `.eth` (ENS) and `.lens` names across chains using LayerZero and CCIP-Read.
-
-**Tech Stack:** `Solidity` `LayerZero` `Omnichain` `ENS`
-
-⭐ 1 Star
-
-</td>
-<td width="50%">
+<td colspan="2" align="center">
 
 ### 💰 [Stablecoin Infrastructure](https://github.com/jeremiah-eth/stablecoin-infra)
-Fiat-backed stablecoin implementation with ERC-20 functionality, reserve management, and permit support.
+Enterprise-grade stablecoin protocol with secure ERC-20 architecture, gasless approvals (EIP-2612 Permit), compliance clawback capabilities, and multi-sig reserve governance.
 
-**Tech Stack:** `Solidity` `DeFi` `Stablecoin`
+**Tech Stack:** `Solidity` `DeFi` `ERC-20` `EIP-2612`
 
 ⭐ 2 Stars
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 💻 [Solidity IDE](https://github.com/jeremiah-eth/Solidity-IDE)
-Professional web-based Solidity IDE with Monaco editor, gas estimation, contract verification, and multi-chain support.
-
-**Tech Stack:** `TypeScript` `Monaco Editor` `Web3`
-
-</td>
-<td width="50%">
-
-### 🧩 [Cheeky LeetCodes](https://github.com/jeremiah-eth/cheeky-leetcodes)
-Comprehensive collection of LeetCode problem solutions implemented in C++ and Python.
-
-**Tech Stack:** `C++` `Python` `Algorithms`
-
-⭐ 1 Star
 
 </td>
 </tr>
