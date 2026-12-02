@@ -127,12 +127,8 @@ Enterprise-grade stablecoin protocol with secure ERC-20 architecture, gasless ap
 ## 📊 GitHub Stats
 
 <div align="center">
-  
-![Jeremiah's GitHub stats](https://github-stats-extended.vercel.app/api?username=jeremiah-eth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true)
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jeremiah-eth&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jeremiah-eth&theme=tokyonight&hide_border=true&background=0D1117&count_private=true)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jeremiah-eth&theme=0)](https://git-wrapped.com/profiles/jeremiah-eth)
 
 </div>
 
